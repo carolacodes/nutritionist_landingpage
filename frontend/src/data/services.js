@@ -1,0 +1,30 @@
+export const services = [
+  {
+    icon: 'person',
+    color: '#7CB518',
+    topBorder: 'border-[#7CB518]',
+    iconBackground: 'bg-[#7CB518]/10',
+    iconText: 'text-[#7CB518]',
+    buttonClass: 'border-2 border-[#7CB518] text-[#7CB518] hover:bg-[#7CB518] hover:text-white transition-colors',
+    cardClass: 'bg-white p-8 rounded-[32px] shadow-sm hover:shadow-md transition-shadow border-t-4 border-[#7CB518]',
+  },
+  {
+    icon: 'trending_up',
+    color: '#FB6107',
+    topBorder: 'border-[#FB6107]',
+    iconBackground: 'bg-[#FB6107]/10',
+    iconText: 'text-[#FB6107]',
+    buttonClass: 'bg-[#FB6107] text-white hover:-translate-y-1 transition-transform shadow-[0_8px_30px_rgb(251,97,7,0.2)]',
+    hasBadge: true,
+    cardClass: 'bg-white p-8 rounded-[32px] shadow-md border-t-4 border-[#FB6107] relative transform md:-translate-y-4',
+  },
+  {
+    icon: 'fitness_center',
+    color: '#FBB02D',
+    topBorder: 'border-[#FBB02D]',
+    iconBackground: 'bg-[#FBB02D]/10',
+    iconText: 'text-[#FBB02D]',
+    buttonClass: 'border-2 border-[#FBB02D] text-[#FBB02D] hover:bg-[#FBB02D] hover:text-white transition-colors',
+    cardClass: 'bg-white p-8 rounded-[32px] shadow-sm hover:shadow-md transition-shadow border-t-4 border-[#FBB02D]',
+  },
+]

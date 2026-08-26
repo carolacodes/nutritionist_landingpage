@@ -1,5 +1,7 @@
 import Button from '../Button/Button.jsx'
 import { useLanguage } from '../../context/useLanguage.js'
+import { getWhatsAppUrl } from '../../utils/whatsapp.js'
+import { whatsappConfig } from '../../config/whatsapp.js'
 
 function Header() {
   const { t, language, toggleLanguage } = useLanguage()
@@ -34,9 +36,14 @@ function Header() {
         >
           {language === 'es' ? 'EN' : 'ES'}
         </Button>
-        <Button className="bg-[#FB6107] text-white px-6 py-3 rounded-[18px] font-button text-button hover:-translate-y-1 transition-transform shadow-[0_8px_30px_rgb(251,97,7,0.2)]">
+        <a
+          href={getWhatsAppUrl(whatsappConfig.messages.general)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-[#FB6107] text-white px-6 py-3 rounded-[18px] font-button text-button hover:-translate-y-1 transition-transform shadow-[0_8px_30px_rgb(251,97,7,0.2)]"
+        >
           {t.cta.book}
-        </Button>
+        </a>
       </div>
     </header>
   )

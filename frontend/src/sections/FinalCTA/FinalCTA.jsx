@@ -1,5 +1,7 @@
-import Button from '../../components/Button/Button.jsx'
+
 import { useLanguage } from '../../context/useLanguage.js'
+import { getWhatsAppUrl } from '../../utils/whatsapp.js'
+import { whatsappConfig } from '../../config/whatsapp.js'
 
 function FinalCTA() {
   const { t } = useLanguage()
@@ -23,9 +25,14 @@ function FinalCTA() {
           {t.finalCTA.heading}
         </h2>
         <p className="text-body-lg text-on-surface-variant mb-8">{t.finalCTA.description}</p>
-        <Button className="bg-[#FB6107] text-white px-8 py-4 rounded-[18px] font-button text-button hover:-translate-y-1 transition-transform shadow-[0_8px_30px_rgb(251,97,7,0.3)]">
+        <a
+          href={getWhatsAppUrl(whatsappConfig.messages.general)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-[#FB6107] text-white px-8 py-4 rounded-[18px] font-button text-button hover:-translate-y-1 transition-transform shadow-[0_8px_30px_rgb(251,97,7,0.3)] inline-block"
+        >
           {t.finalCTA.button}
-        </Button>
+        </a>
       </div>
     </section>
   )

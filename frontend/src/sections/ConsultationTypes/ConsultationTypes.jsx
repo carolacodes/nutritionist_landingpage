@@ -1,4 +1,5 @@
 import { useLanguage } from '../../context/useLanguage.js'
+import consultationImage from '../../assets/images/consulting.png'
 
 function ConsultationTypes() {
   const { t } = useLanguage()
@@ -28,9 +29,9 @@ function ConsultationTypes() {
         </div>
         <div className="w-full md:w-1/2 order-1 md:order-2">
           <img
-            alt="Nutricionista en videollamada online"
+            src={consultationImage}
+            alt="Nutricionista atendiendo a una paciente en consulta"
             className="w-full rounded-[32px] object-cover shadow-lg h-[400px]"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzGXQYoGQaLm21jT5iY68krfMNbpVXMuLz3F74dwDtbg-TsviPAZ87n8CITLjY08s_W8AqeaGwEqZDk50_ssCgod_aQehbIYc772QoibCXmpPebEmr62YYwnYHElcrDZLJkOiWjVfjNCn0ILZJZoJdixYiArdhNb3zO68L-LHESkdoNLjcOqreLusKaq6rAAGLbpnLyGTSX3iP0ZIt1QuVToaUD-rTLHh-DVP74s7FKLVuxu28Njdst23j8n3Frs3Prw"
           />
         </div>
       </div>

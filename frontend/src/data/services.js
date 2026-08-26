@@ -7,6 +7,7 @@ export const services = [
     iconText: 'text-[#7CB518]',
     buttonClass: 'border-2 border-[#7CB518] text-[#7CB518] hover:bg-[#7CB518] hover:text-white transition-colors',
     cardClass: 'bg-white p-8 rounded-[32px] shadow-sm hover:shadow-md transition-shadow border-t-4 border-[#7CB518]',
+    whatsappMessage: 'initial',
   },
   {
     icon: 'trending_up',
@@ -17,6 +18,7 @@ export const services = [
     buttonClass: 'bg-[#FB6107] text-white hover:-translate-y-1 transition-transform shadow-[0_8px_30px_rgb(251,97,7,0.2)]',
     hasBadge: true,
     cardClass: 'bg-white p-8 rounded-[32px] shadow-md border-t-4 border-[#FB6107] relative transform md:-translate-y-4',
+    whatsappMessage: 'followUp',
   },
   {
     icon: 'fitness_center',
@@ -26,5 +28,6 @@ export const services = [
     iconText: 'text-[#FBB02D]',
     buttonClass: 'border-2 border-[#FBB02D] text-[#FBB02D] hover:bg-[#FBB02D] hover:text-white transition-colors',
     cardClass: 'bg-white p-8 rounded-[32px] shadow-sm hover:shadow-md transition-shadow border-t-4 border-[#FBB02D]',
+    whatsappMessage: 'sports',
   },
 ]

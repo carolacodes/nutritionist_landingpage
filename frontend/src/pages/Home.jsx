@@ -12,6 +12,7 @@ import Reviews from '../sections/Reviews/Reviews.jsx'
 import Services from '../sections/Services/Services.jsx'
 import TrustStrip from '../sections/TrustStrip/TrustStrip.jsx'
 import { useScrollReveal } from '../hooks/useScrollReveal.js'
+import WhatsAppButton from '../components/WhatsAppButton/WhatsAppButton.jsx'
 
 function Home() {
   useScrollReveal()
@@ -33,6 +34,7 @@ function Home() {
         <FinalCTA />
       </main>
       <Footer />
+      <WhatsAppButton />
     </>
   )
 }

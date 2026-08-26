@@ -1,5 +1,8 @@
 import Button from '../../components/Button/Button.jsx'
 import { useLanguage } from '../../context/useLanguage.js'
+import { getWhatsAppUrl } from '../../utils/whatsapp.js'
+import { whatsappConfig } from '../../config/whatsapp.js'
+import heroMealPlan from '../../assets/images/header.png'
 
 function Hero() {
   const { t } = useLanguage()
@@ -18,9 +21,14 @@ function Hero() {
           {t.hero.subtitle}
         </p>
         <div className="flex flex-wrap gap-4">
-          <Button className="w-full sm:w-auto bg-[#FB6107] text-white px-8 py-4 rounded-[18px] font-button text-button hover:-translate-y-1 transition-transform shadow-[0_8px_30px_rgb(251,97,7,0.2)]">
+          <a
+            href={getWhatsAppUrl(whatsappConfig.messages.general)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto bg-[#FB6107] text-white px-8 py-4 rounded-[18px] font-button text-button hover:-translate-y-1 transition-transform shadow-[0_8px_30px_rgb(251,97,7,0.2)] text-center"
+          >
             {t.cta.book}
-          </Button>
+          </a>
           <Button className="w-full sm:w-auto bg-transparent border-2 border-primary-container text-primary-container px-8 py-4 rounded-[18px] font-button text-button hover:bg-primary-container hover:text-white transition-colors">
             {t.cta.services}
           </Button>
@@ -28,25 +36,58 @@ function Hero() {
       </div>
       <div className="w-full md:w-1/2 relative h-[500px] md:h-[600px] fade-in-up" style={{ transitionDelay: '0.2s' }}>
         <img
-          alt="Nutricionista profesional sonriendo en su consultorio"
+          src={heroMealPlan}
+          alt="Persona planificando su alimentación semanal con alimentos saludables"
           className="w-full h-full object-cover rounded-[32px] shadow-lg relative z-10"
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhUNdNbJb-rEOjEXXcyeF8YMA6cV1OCm4sI8SZWnSerrmJ6WGUoMmK_fD8u77hyAP6ZqwOgBg7HxljFETUCpjw5Ru7HsO-pTX6Y19egJkC0uaMZX77xff4JRzPrhCkxYUa90Mobzz3RN3rsCxwMhWBFx8deYXX-Kvj87roycnzFiNthL3NybVVBHee1qUPdhuF6lwB2UWk98QW1TbnM8EVP7ekvh9OHoG1wSZDVlThR9DRm8M61tPupsmOILJcBF9lng"
         />
         <img
           alt="Aguacate fresco cortado por la mitad"
-          className="absolute -top-10 -left-10 w-32 h-32 object-contain float-animation z-20"
+          className="absolute
+          -top-6
+          -left-5
+          md:-top-10
+          md:-left-8
+          w-16
+          h-20
+          md:w-24
+          md:h-28
+          object-contain
+          float-animation
+          z-20"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH5kf6B4q2bIol6JtM9HG7OFijYN8VjZyoxCs2X6hmFyHDn-td9djr3QjFlO-nmeWO12gXF7o1vGqJyhTd4MDRQuODkFn59ozkvI8IfaXIb2u80Mz0Iiu1fVmsFh-E2GCvg0kYAQ2vcKgXnDVI1RJvyxCoHq3mVJisChXZxyrzFgCHm4YBV0rbM0aAH5TpEV1a2zt4XIWz_EmFVTAB0AZtvIxADbNjT6X8-pqvW-_oY67M9Vwt8HKeVdeBm2toIguOxQ"
           style={{ animationDelay: '0s' }}
         />
         <img
           alt="Rodaja de toronja jugosa"
-          className="absolute bottom-20 -right-12 w-40 h-40 object-contain float-animation z-20"
+          className="absolute
+          top-[58%]
+          -right-5
+          md:top-[55%]
+          md:-right-10
+          w-24
+          h-24
+          md:w-32
+          md:h-32
+          object-contain
+          float-animation
+          z-20"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXkBvF7OU57RyD3iYGzEbnGtFcmxZP9LbW5EF83pcQTOJT7rRCBA7GNwaW8B8w1Gxjsuljs7Q-GHDuNWOiynkwa9XViAe4gV0WsuQP1pzVaSO42I-tDNZjrCOyLeTbl19KQBL4mqfLim_dZBsiAViUWcm9zON6gKQnqePQipQLa3gts0jkvGFyZugYadgvf1IOsCDdM9PjOhSfR-XFErSsPOS52O_C2NmJVN9oFKM0b43nQewOco4QROShe6cu9Z026A"
           style={{ animationDelay: '1s' }}
         />
         <img
           alt="Fresas frescas cayendo"
-          className="absolute -bottom-8 left-10 w-24 h-24 object-contain float-animation z-20"
+          className="absolute
+          -bottom-5
+          left-6
+          md:-bottom-8
+          md:left-10
+          w-16
+          h-16
+          md:w-20
+          md:h-20
+          object-contain
+          float-animation
+          z-20"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMIXvMjY8y9myF6r9cs-8TrE1ZM4AaRySOFLp9_ogaeGvXCjGuM8KJXveCjYwkSj4L6yfJHUPDe2VUM3QHDD6dhNqRkPBPqtoMtP01aJxaUPJebPUt9g59HfrnRx9D3eu2NHCOlrr7cYael248-bfwRTMGMZ5gUs9IxHcQhdmkOQrrNs3RqLbAti5I3L3ul7qPUEPxtAFp6hlIa-TFNeQQE3eayxXDhQmH7_j_mUZHYbptQdK-3qElrs3C-Y4OpKUR_A"
           style={{ animationDelay: '2s', filter: 'blur(2px)' }}
         />

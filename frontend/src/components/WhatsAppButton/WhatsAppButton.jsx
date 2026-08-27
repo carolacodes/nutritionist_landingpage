@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import whatsappIcon from '../../assets/icons/whatsapp.svg.webp'
+import whatsappIcon from '../../assets/icons/WhatsApp.svg.webp'
 import { getWhatsAppUrl } from '../../utils/whatsapp.js'
 import { whatsappConfig } from '../../config/whatsapp.js'
 
